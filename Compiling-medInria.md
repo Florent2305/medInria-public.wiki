@@ -11,5 +11,8 @@ git clone git@github.com:medInria/medinria-superproject.git
 mkdir build
 cd build
 ccmake ../medinria-superproject/
+```
+Then in CMake you just configure (C) and generate (G), and finally:
+```
 make
 ```
