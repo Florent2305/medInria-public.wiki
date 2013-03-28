@@ -16,3 +16,4 @@ Then in CMake you just configure (C) and generate (G), and finally:
 ```
 make
 ```
+and go for a coffee, it will compile for a while.
