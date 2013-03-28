@@ -6,12 +6,10 @@ To compile everything, you just need these steps:
 * Install [CMake](http://www.cmake.org)
 * run the following commands:
 
+```
 git clone git@github.com:medInria/medinria-superproject.git
-
 mkdir build
-
 cd build
-
 ccmake ../medinria-superproject/
-
 make
+```
