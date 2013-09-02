@@ -1,4 +1,4 @@
-This is a list of bugs that can be tackled by new contributors looking to get their hands dirty with medInria. If you decide to start working on one of these, let us know on the [medInria-users mailing list](http://med.inria.fr/contact), so we can let you know if someone is already working on it, and if not, how best to go about it.
+This is a list of bugs that can be tackled by new contributors looking to get their hands dirty with medInria. If you decide to start working on one of these, let us know on the [medInria-users mailing list](http://med.inria.fr/contact), so we can inform you if someone is already working on it, and if not, how best to go about it.
 
 Don't hesitate to use the [forum](http://med.inria.fr/forum/index) or [mailing lists](http://med.inria.fr/contact) to ask for help.
 
