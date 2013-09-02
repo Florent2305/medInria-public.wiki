@@ -5,7 +5,6 @@ Don't hesitate to use the [forum](http://med.inria.fr/forum/index) or [mailing l
 ## Easy
 
 * [Centralized shortcut manager](https://med.inria.fr/redmine/issues/1758)
-* https://med.inria.fr/redmine/issues/1754
 * https://med.inria.fr/redmine/issues/1525
 * https://med.inria.fr/redmine/issues/1405
 * [Disabling buttons during actions, so they can't re-triggered](https://med.inria.fr/redmine/issues/279)
