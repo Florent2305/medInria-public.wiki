@@ -12,6 +12,6 @@ Should Works on all plateforme, inherths from QWidget.
 
 ###QVTKGraphicsItem
 
-Allow to draw on the top of the view thanks to the QtGraphics framework. the widget returned by the view has to be a QGraphicsView. works well with some work (sync of the size of the item and the view, binds between Qt and VTK doubleClick event missing) under Linux and OSX, see https://github.com/rdebroiz/medInria-public/tree/ContainerAndViewRefactoring-graphicsItem but not with windows, where performances are not acceptable.
+Allow to draw on the top of the view thanks to the QtGraphics framework. the widget returned by the view has to be a QGraphicsView. works well with some work (sync of the size of the item and the view, binds between Qt and VTK doubleClick event missing) under Linux and OSX, https://github.com/rdebroiz/medInria-public/tree/ContainerAndViewRefactoring-graphicsItem-windows but not with windows, where performances are not acceptable.
 
 ```QPixmap QPixmap::grabWidget()``` is still not possible but we can use the ```QImage QGLFrmaeBufferObject::toImage()``` to get around (QVTKGraphicsItem, has a QGLFrmaeBufferObject as protected member). 
