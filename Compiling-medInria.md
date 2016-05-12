@@ -4,13 +4,14 @@ To compile everything, you just need these steps:
 
 * Install [Git](http://git-scm.com)
 * Install [CMake](http://www.cmake.org)
+* Install [Qt5](https://www.qt.io)
 * run the following commands:
 
 ```
-git clone git@github.com:medInria/medinria-superproject.git
+git clone https://github.com/medInria/medInria-public.git
 mkdir build
 cd build
-ccmake ../medinria-superproject/
+ccmake ../medInria-public
 ```
 Then in CMake you just configure (C) and generate (G), and finally:
 ```
