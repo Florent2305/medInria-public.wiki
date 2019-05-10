@@ -11,6 +11,7 @@ Liste des logiciels prérequis :
 * 
 * 
 
+|       |   |   |   |
 |-------|---|---|---|
 | **Qt5**<br/>Framework C++ sur le quel est forgé medInria |[Téléchargement](https://www.qt.io/download-thank-you)|[Official website](https://www.qt.io/)|   |
 | **Boost**<br/>Bibliothèque C++ utile pour certaines fonctions mathématiques. |[Téléchargement](https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.7z "titi toto")| [Page officiel](https://www.boost.org/) |   |
