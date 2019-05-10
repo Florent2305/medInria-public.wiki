@@ -1,5 +1,5 @@
 Liste des logiciels prérequis :
-* MS-Visual Studio 2017 ou supérieur : Le compilateur pour medInria sous MS-Windows. Assurez-vous juste que la version n’est pas trop récente pour CMake et Qt
+## * [Visual Studio 2017 ou supérieur](https://visualstudio.microsoft.com/fr/vs/) : Le compilateur pour medInria sous MS-Windows. Assurez-vous juste que la version n’est pas trop récente pour CMake et Qt
   * https://visualstudio.microsoft.com/fr/vs/
   * https://docs.microsoft.com/fr-fr/visualstudio/releasenotes/vs2017-relnotes
   * https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15
