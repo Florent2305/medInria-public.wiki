@@ -1,12 +1,10 @@
 Liste des logiciels prérequis :
-* # [Visual Studio 2017 ou supérieur](https://visualstudio.microsoft.com/fr/vs/) : Le compilateur pour medInria sous MS-Windows. Assurez-vous juste que la version n’est pas trop récente pour CMake et Qt
+# [Visual Studio 2017 ou supérieur](https://visualstudio.microsoft.com/fr/vs/) : Le compilateur pour medInria sous MS-Windows. Assurez-vous juste que la version n’est pas trop récente pour CMake et Qt
   * https://docs.microsoft.com/fr-fr/visualstudio/releasenotes/vs2017-relnotes
   * https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15
-* ## [CMake](https://cmake.org/): Pour la génération de la suite de compilation (solution visual studio ou autre)
+## [CMake](https://cmake.org/): Pour la génération de la suite de compilation (solution visual studio ou autre)
   * https://github.com/Kitware/CMake/releases/download/v3.14.3/cmake-3.14.3-win64-x64.msi
-* ### Qt 5 : Framework C++ sur le quel est forgé medInria
-
-  * https://www.qt.io/
+### [Qt5](https://www.qt.io/) : Framework C++ sur le quel est forgé medInria
   * https://www.qt.io/download-thank-you
 * Boost : Bibliothèque C++ utile pour certaines fonctions mathématiques.
   * https://www.boost.org/
