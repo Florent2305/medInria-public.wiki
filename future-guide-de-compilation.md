@@ -6,13 +6,13 @@ Liste des logiciels prérequis :
   * https://github.com/Kitware/CMake/releases/download/v3.14.3/cmake-3.14.3-win64-x64.msi
 
 
-## Qt5
-Framework C++ sur le quel est forgé medInria
-* [download](https://www.qt.io/download-thank-you)
-* [Official website](https://www.qt.io/)
+## 
+
+* 
+* 
 
 
-|       |   |   |   |
+| **Qt5**<br/>Framework C++ sur le quel est forgé medInria |[Téléchargement](https://www.qt.io/download-thank-you)|[Official website](https://www.qt.io/)|   |
 |-------|---|---|---|
 | **Boost**<br/>Bibliothèque C++ utile pour certaines fonctions mathématiques. |[Téléchargement](https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.7z "titi toto")| [Page officiel](https://www.boost.org/) |   |
 |       |   |   |   |
