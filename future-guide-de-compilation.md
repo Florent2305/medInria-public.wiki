@@ -1,4 +1,4 @@
-Liste des logiciels prérequis :
+## Liste des logiciels prérequis :
 
 |       |   |   |   |
 |-------|---|---|---|
@@ -13,16 +13,11 @@ Liste des logiciels prérequis :
 |       |   |   |   |
 
 
-
-
-
 ***
+## Liste des logiciels fortement recommandés :
 
-Liste des logiciels fortement recommandés :
-* Process Explorer utile pour surveiller le processus de compilation est les instances de medInria en debug
-  * https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer
-  * https://download.sysinternals.com/files/ProcessExplorer.zip
-* Notpad++ utile pour éditer simplement des sources ainsi que les fichiers CMake de medInria
-  * https://notepad-plus-plus.org/fr/
-  * https://notepad-plus-plus.org/
-  * https://notepad-plus-plus.org/repository/7.x/7.6.6/npp.7.6.6.Installer.x64.exe
+|       |   |   |   |
+|-------|---|---|---|
+| **Process Explorer**<br/>Utile pour surveiller le processus de compilation est les instances de medInria en debug. |[Téléchargement](https://download.sysinternals.com/files/ProcessExplorer.zip)                    | [Page officielle](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) |   |
+| **Notpad++**<br/>        Utile pour éditer simplement des sources ainsi que les fichiers CMake de medInria.        |[Téléchargement](https://notepad-plus-plus.org/repository/7.x/7.6.6/npp.7.6.6.Installer.x64.exe) | [Page officielle](https://notepad-plus-plus.org/fr/)                                        |   |
+|       |   |   |   |
