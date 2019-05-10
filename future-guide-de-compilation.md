@@ -14,7 +14,7 @@ Framework C++ sur le quel est forgé medInria
 
 |       |   |   |   |
 |-------|---|---|---|
-| Boost<br/> |[Téléchargement](https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.7z)| [Page officiel](https://www.boost.org/) |   |
+| Boost<br/>Bibliothèque C++ utile pour certaines fonctions mathématiques. |[Téléchargement](https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.7z)| [Page officiel](https://www.boost.org/) |   |
 |-------|---|---|---|
 |       |   |   |   |
 
