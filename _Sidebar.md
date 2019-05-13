@@ -1,2 +1,2 @@
-Installation EN
-Installation FR
+Installation EN<br/>
+Installation FR<br/>
