@@ -1,0 +1,38 @@
+# 7-Zip
+
+## Description
+7-Zip est un logiciel de compression de données et d’archivage de fichiers parmis les plus puissants disponibles.
+Il est gratuit et libre et s'intègre bien à l'explorateur Windows.<br/>
+Il prend en charge notament pour la compression ou l'archivage les formats:
+ * zip
+ * 7z
+ * tar
+ * gzip
+ * bzip2
+ * ...
+ 
+et pour la décompression ou déarchivage:
+ * rar
+ * cpio
+ * ...
+ 
+## Utilisation
+Dans le cadre de medInria 7-zip est utiliser pour décompresser l'archive de la librairie C++ **`Boost`**.
+Il peut par la suite être très utile pour la compression de fichier même dans un cadre autre que celui de medInria.
+
+## Pages relatives
+ * [Téléchargement](https://www.7-zip.org/a/7z1900-x64.exe)
+ * [Page officielle](https://www.7-zip.fr/)
+ * **[Boost](fr_boost)**
+
+## Instalation
+### Executez l'installeur de 7-Zip.<br/><br/>
+Exécutez `7-Zip File Manager` en tant qu'administrateur<br/>
+[[/img/devenv/windows/7zip/7zip_1.PNG|alt="lancer 7Zip en admin"]]<br/><br/>
+Dans les options de `7-Zip File Manager` associez 7-Zip au moins avec l'extantion 7z.<br/>
+[[/img/devenv/windows/7zip/7zip_2.PNG|alt="Associer des extensions de fichier à 7Zip"]]<br/><br/>
+
+## Instalation suivante
+7-Zip servant à décompresser Boost la prochaine étape est la mise en place de ce dernier.<br/>
+**[Boost](fr_boost)**
+ 
