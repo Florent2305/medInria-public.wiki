@@ -5,7 +5,7 @@
 
 |       |   |   |   |
 |-------|---|---|---|
-| **Visual Studio 2017**<br/>Le compilateur pour medInria sous MS-Windows.                       |[Téléchargement](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)                       | [Page officielle](https://visualstudio.microsoft.com/fr/vs/) |  [Étapes d'instalation](./fr/devenv/windows/visualstudio/install) |
+| **Visual Studio 2017**<br/>Le compilateur pour medInria sous MS-Windows.                       |[Téléchargement](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)                       | [Page officielle](https://visualstudio.microsoft.com/fr/vs/) |  [Étapes d'instalation](fr_visualstudio.md) |
 | **CMake**<br/>Pour la génération de la suite de compilation (solution visual studio ou autre). |[Téléchargement](https://github.com/Kitware/CMake/releases/download/v3.14.3/cmake-3.14.3-win64-x64.msi)                        | [Page officielle](https://cmake.org/)                        |   |
 | **Qt5**<br/>Framework C++ sur le quel est forgé medInria.                                      |[Téléchargement](https://www.qt.io/download-thank-you)                                                                         | [Page officielle](https://www.qt.io/)                        |   |
 | **Boost**<br/>Bibliothèque C++ utile pour certaines fonctions mathématiques.                   |[Téléchargement](https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.7z "titi toto")                            | [Page officielle](https://www.boost.org/)                    |   |
