@@ -27,10 +27,10 @@ Il peut par la suite être très utile pour la compression de fichier même dans
 
 ## Instalation
 ### Executez l'installeur de 7-Zip.<br/><br/>
-Exécutez `7-Zip File Manager` en tant qu'administrateur<br/>
-[[/img/devenv/windows/7zip/7zip_1.PNG|alt="lancer 7Zip en admin"]]<br/><br/>
-Dans les options de `7-Zip File Manager` associez 7-Zip au moins avec l'extantion 7z.<br/>
-[[/img/devenv/windows/7zip/7zip_2.PNG|alt="Associer des extensions de fichier à 7Zip"]]<br/><br/>
+Exécutez `7-Zip File Manager` en tant qu'administrateur<br/><br/>
+[[/img/devenv/windows/7zip/7zip_1.PNG|alt="lancer 7Zip en admin"]]<br/><br/><br/>
+Dans les options de `7-Zip File Manager` associez 7-Zip au moins avec l'extantion 7z.<br/><br/>
+[[/img/devenv/windows/7zip/7zip_2.PNG|alt="Associer des extensions de fichier à 7Zip"]]<br/><br/><br/>
 
 ## Instalation suivante
 7-Zip servant à décompresser Boost la prochaine étape est la mise en place de ce dernier.<br/>
