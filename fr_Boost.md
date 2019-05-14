@@ -16,12 +16,12 @@ Sa mise en oeuvre est présente dans le plugin **`itkDataSHImage`**.
 Dans un explorateur de fichier, faite un clic droit sur l'archive de boost.<br/>
 _Par exemple boost_1_70_0.7z_<br/>
 
-Clikez sur `Extraire les fichiers...`.<br/>
-[[/img/devenv/windows/boost/Boost_1.PNG|alt="Extraire les fichiers, menu contextuel"]]<br/><br/>
-Effectuer l'extration de préférence dans `C:\`.<br/>
-[[/img/devenv/windows/boost/Boost_2.PNG|alt="Choisr l'emplacement"]]<br/><br/>
-Renomez si possible le répertoir d'xtration en `C:\boost`.<br/>
-[[/img/devenv/windows/boost/Boost_3.PNG|alt="Ancien nom"]]<br/><br/>
+Clikez sur `Extraire les fichiers...`.<br/><br/>
+[[/img/devenv/windows/boost/Boost_1.PNG|alt="Extraire les fichiers, menu contextuel"]]<br/><br/><br/><br/>
+Effectuer l'extration de préférence dans `C:\`.<br/><br/>
+[[/img/devenv/windows/boost/Boost_2.PNG|alt="Choisr l'emplacement"]]<br/><br/><br/><br/>
+Renomez si possible le répertoir d'xtration en `C:\boost`.<br/><br/>
+[[/img/devenv/windows/boost/Boost_3.PNG|alt="Ancien nom"]]
 [[/img/devenv/windows/boost/Boost_4.PNG|alt="Nouveau nom"]]<br/><br/>
 
 ### Attention<br/>
