@@ -16,13 +16,13 @@ Lancez l'installation de Qt.<br/>
 
 
 Clikez sur `Skip` à moins que vous ne vouliez travailler avec un compte Qt.<br/>
-[[/img/devenv/windows/qt/Qt_1.PNG|alt="Passer la demande de compte Qt"]]<br/><br/>
+[[/img/devenv/windows/qt/Qt_1.PNG|alt="Passer la demande de compte Qt"]]<br/><br/><br/><br/>
 Sélectionnez le répertoir d'instalation de préférence dans `C:\Qt`.<br/>
-[[/img/devenv/windows/qt/Qt_2.PNG|alt="Choisr l'emplacement"]]<br/><br/>
+[[/img/devenv/windows/qt/Qt_2.PNG|alt="Choisr l'emplacement"]]<br/><br/><br/><br/>
 Sélectionnez la version de Qt correspondant au Visual Studio choisi, ici MSVC 2017 64-bits.<br/>
-[[/img/devenv/windows/qt/Qt_3.PNG|alt="Choisr l'emplacement"]]<br/><br/>
+[[/img/devenv/windows/qt/Qt_3.PNG|alt="Choisr l'emplacement"]]<br/><br/><br/><br/>
 L'installation prend un certain temps.<br/>
-[[/img/devenv/windows/qt/Qt_4.PNG|alt="Choisr l'emplacement"]]<br/><br/>
+[[/img/devenv/windows/qt/Qt_4.PNG|alt="Choisr l'emplacement"]]<br/><br/><br/>
 
 ### Attention<br/>
 Avec Qt vien l'IDE QtCreator, si vous souhaitez l'utiliser il faudra quand même installer visual studio pour avoir le compilateur.
