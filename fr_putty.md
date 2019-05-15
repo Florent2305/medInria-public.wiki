@@ -5,7 +5,7 @@ PuTTY est un client SSH.
  
 ## Utilisation
 Dans le cadre de medInria **`PuTTY`** apporte la génération des clés SSH.<br/>
-**IMPORTANT** Les clé SSH sont indispensable pour les `parties privées` de medInria et facilite grandement les `transactions avec github`.
+**IMPORTANT** Les clés SSH sont indispensable pour les `parties privées` de medInria et facilite grandement les `transactions avec github`.
 
 ## Pages relatives
  * [Téléchargement](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.71-installer.msi)
