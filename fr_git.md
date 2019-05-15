@@ -14,7 +14,7 @@ Dans le cadre de medInria **`Git for Windows`** permet de versionner le code sou
 ### Procédure
 Exécutez l’installeur de `Git for Windows`.<br/><br/>
 [[/img/devenv/windows/git/git_1.PNG|alt=""]]<br/><br/>
-Sélectionnez votre éditeur préférer pour que GIT puisse l'utiliser, par exemple Notepad++ si vous l'avez déjà installer.<br/>
+Sélectionnez votre éditeur préférer pour que GIT puisse l'utiliser, par exemple Notepad++ si vous l'avez déjà installé.<br/>
 [[/img/devenv/windows/git/git_2.PNG|alt="Sélection de l'éditeur de texte"]]<br/><br/>
 Sélectionnez `Git from the command line and also from 3rd-party sofware` et ne surtout pas utiliser `Use Git from Git Bash only`.<br/>
 [[/img/devenv/windows/git/git_3.PNG|alt="Rendre Git accessible aux autres logiciels types CMake et Visual"]]<br/><br/>
