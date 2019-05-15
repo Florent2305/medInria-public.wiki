@@ -25,8 +25,8 @@ Renommez si possible le répertoire d'extraction en `C:\boost`.<br/><br/>
 [[/img/devenv/windows/boost/Boost_4.PNG|alt="Nouveau nom"]]<br/><br/>
 
 ### Attention<br/>
-Si le répertoir final n'est pas `C:\boost\` CMake pourrait alors ne pas trouver l'emplacement de `boost` tout seul.<br/>
-Il faudra alors renseigner manuellement la variable CMake `Boost_INCLUDE_DIR` et vous puvez ignorer la variable `Boost_DIR`.<br/>
+Si le répertoire final n'est pas `C:\boost\` CMake pourrait alors ne pas trouver l'emplacement de `boost` tout seul.<br/>
+Il faudra alors renseigner manuellement la variable CMake `Boost_INCLUDE_DIR` et vous pouvez ignorer la variable `Boost_DIR`.<br/>
 
 ## Installation suivante
 L’installation suivante est celle de Qt5.<br/>
