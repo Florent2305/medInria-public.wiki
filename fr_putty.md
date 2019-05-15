@@ -27,7 +27,7 @@ Sauvegardez les clés dans le dossier .ssh<br/><br/>
 [[/img/devenv/windows/putty/puttygen_4.PNG|alt="Exécution du générateur de clé SSH"]]<br/><br/>
 
 ### Attention<br/>
-Il est important de resté cohérent dans les nom des clés.
+Il est important de rester cohérent dans les nom des clés.
 
 ## Installation suivante
 L’installation suivante est celle de `Git for Windows`.<br/>
