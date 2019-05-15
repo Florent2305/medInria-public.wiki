@@ -28,7 +28,7 @@ Finalisation de l'instalation.<br/>
 [[/img/devenv/windows/git/git_7.PNG|alt="fin"]]<br/><br/>
 
 ### Attention<br/>
-De **mauvaises options** peuvent rendre le téléchargement de source intégrer aux **CMakes **et donc in fine à **Visual Studio** inopérant.
+De **mauvaises options** peuvent rendre le téléchargement de source intégrer aux **CMakes** et donc in fine à **Visual Studio** inopérant.
 
 ## Installation suivante
 L’installation suivante est celle de `Tortoise Git`.<br/>
