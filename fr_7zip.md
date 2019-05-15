@@ -26,7 +26,9 @@ Il peut par la suite être très utile pour la compression de fichier même dans
  * **[Boost](fr_boost)**
 
 ## Instalation
-### Executez l'installeur de 7-Zip.<br/><br/>
+### Procédure
+Suivez l'instalation par défault de 7-Zip
+### Post instalation
 Exécutez `7-Zip File Manager` en tant qu'administrateur<br/><br/>
 [[/img/devenv/windows/7zip/7zip_1.PNG|alt="lancer 7Zip en admin"]]<br/><br/><br/>
 Dans les options de `7-Zip File Manager` associez 7-Zip au moins avec l'extantion 7z.<br/><br/>
