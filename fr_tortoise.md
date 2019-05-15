@@ -19,9 +19,9 @@ Sélectionnez `TortoiseGitPlink`.<br/>
 [[/img/devenv/windows/tortoise/tortoise_1.PNG|alt="TortoiseGitPlink"]]<br/><br/>
 Choisicez la langue de Tortoise, l'anglais est recommandé pour garder la cohérence avec le vocabulaire usuel de GIT.<br/>
 [[/img/devenv/windows/tortoise/tortoise_2.PNG|alt="Langue"]]<br/><br/>
-Indiquez, l'emplacement de l’exécutable de Git si cela n'est pas automatiquement remplis, par défaut le chemin devrait être `C:\\Program Files\\Git\\bin`.<br/>
+Indiquez, l'emplacement de l’exécutable de Git si cela n'est pas automatiquement remplis, par défaut le chemin devrait être `C:\Program Files\Git\bin`.<br/>
 [[/img/devenv/windows/tortoise/tortoise_3.PNG|alt="Chemin de Git bin"]]<br/><br/>
-Renseignez votre nom ou pseudo et votre email de développeur`.<br/>
+Renseignez votre nom ou pseudo et votre email de développeur.<br/>
 [[/img/devenv/windows/tortoise/tortoise_4.PNG|alt="Identité"]]<br/><br/>
 Veillez à ce que SSH soit régler sur `TortoiseGitPlink` et "Credential helper" sur `manager`.<br/>
 Il peut être une bonne idée continuer à personnaliser l'installation avec `Advanced...`.<br/>
