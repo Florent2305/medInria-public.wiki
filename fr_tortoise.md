@@ -24,13 +24,22 @@ Indiquez, l'emplacement de l’exécutable de Git si cela n'est pas automatiquem
 Renseignez votre nom ou pseudo et votre email de développeur.<br/>
 [[/img/devenv/windows/tortoise/tortoise_4.PNG|alt="Identité"]]<br/><br/>
 Veillez à ce que SSH soit régler sur `TortoiseGitPlink` et "Credential helper" sur `manager`.<br/>
-Il peut être une bonne idée continuer à personnaliser l'installation avec `Advanced...`.<br/>
+Il peut être une bonne idée de continuer à personnaliser l'installation avec `Advanced...`.<br/>
 [[/img/devenv/windows/tortoise/tortoise_5.PNG|alt="Athentication and credential store"]]<br/><br/>
 
 ### Post installation
+Ouvrez les `Propriétés système` de Windows.<br/>
+[[/img/devenv/windows/sshVar1.PNG]]<br/><br/>
+Cliquez sur `Variables d'environnement...`.<br/>
+[[/img/devenv/windows/sshVar_2.PNG|alt="Propriétés système"]]<br/><br/>
+Cliquez sur le bouton `Nouvelle...` du bas pour créer une nouvelle variable système.<br/>
+[[/img/devenv/windows/sshVar_3.PNG|alt="Variables d'environnement"]]<br/><br/>
+Nommez la variable `GIT_SSH` et donnez lui pour valeur le chemin complet vers `TortoiseGitPlink.exe`.<br/>
+[[/img/devenv/windows/sshVar_4.PNG|alt="Nouvelle variable système"]]<br/><br/>
 
-### Attention<br/>
-De mauvaises options peuvent rendre le téléchargement de source intégrer aux CMakes et donc in fine à Visual Studio inopérant.
+### Attention
+ * De mauvaises options peuvent rendre le téléchargement de source intégrer aux CMakes et donc in fine à Visual Studio inopérant.<br/>
+ * La création de la variable `GIT_SSH` est primodiale pour que Git puisse utiliser l'authentification par clé ssh en console ou intégrer à des chaines de compilation.
 
 ## Installation suivante
 L’installation suivante est celle de `Tortoise Git`.<br/>
