@@ -6,7 +6,7 @@
  
 ## 7-Zip
 Référez-vous à l'étape de post-installation.<br/>
-[7-Zip Attention](fr_7zip#Post installation)
+[7-Zip Attention](fr_7zip#Post-installation)
 
 ## Boost
 Si le répertoire final n'est pas `C:\boost\` CMake pourrait alors ne pas trouver l'emplacement de `boost` tout seul.<br/>
