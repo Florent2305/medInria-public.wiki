@@ -12,13 +12,13 @@ _Si vous utilisez une `version plus récente`, assurez-vous juste que la version
  * [Téléchargement](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
  * [Page officielle](https://visualstudio.microsoft.com/fr/vs/)
 
-## Instalation
+## Installation
 ### Procédure
-Executez l'installeur de visual studio 2017.<br/><br/>
-Sélectinnez **Dévellopement Desktop en C++**<br/>
+Exécutez l'installeur de Visual Studio 2017.<br/><br/>
+Sélectionnez **Développement Desktop en C++**<br/>
 [[/img/devenv/windows/visualstudio/VS2017_1.PNG|alt="Dev C++ Desktop"]]<br/><br/>
 Assurez-vous que  **Outils Visual C++ pour CMake** soit coché<br/>
 [[/img/devenv/windows/visualstudio/VS2017_2.PNG]]<br/><br/>
-Pour un environnement de dévellopement optimum préferez l'interface **Visual C++**<br/>
+Pour un environnement de développement optimum préférez l'interface **Visual C++**<br/>
 [[/img/devenv/windows/visualstudio/VS2017_3.PNG]]<br/><br/>
 

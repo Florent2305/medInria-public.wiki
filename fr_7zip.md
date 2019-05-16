@@ -1,9 +1,9 @@
 # 7-Zip
 
 ## Description
-7-Zip est un logiciel de compression de données et d’archivage de fichiers parmis les plus puissants disponibles.
+7-Zip est un logiciel de compression de données et d’archivage de fichiers parmi les plus puissants disponibles.
 Il est gratuit et libre et s'intègre bien à l'explorateur Windows.<br/>
-Il prend en charge notament pour la compression ou l'archivage les formats:
+Il prend en charge notamment pour la compression ou l'archivage les formats:
  * zip
  * 7z
  * tar
@@ -11,7 +11,7 @@ Il prend en charge notament pour la compression ou l'archivage les formats:
  * bzip2
  * ...
  
-et pour la décompression ou déarchivage:
+et pour la décompression ou désarchivage:
  * rar
  * cpio
  * ...
@@ -27,14 +27,14 @@ Il peut par la suite être très utile pour la compression de fichier même dans
 
 ## Instalation
 ### Procédure
-Suivez l'instalation par défault de 7-Zip
-### Post instalation
+Suivez l'instalation par défaut de 7-Zip
+### Post installation
 Exécutez `7-Zip File Manager` en tant qu'administrateur<br/><br/>
 [[/img/devenv/windows/7zip/7zip_1.PNG|alt="lancer 7Zip en admin"]]<br/><br/><br/>
 Dans les options de `7-Zip File Manager` associez 7-Zip au moins avec l'extantion 7z.<br/><br/>
 [[/img/devenv/windows/7zip/7zip_2.PNG|alt="Associer des extensions de fichier à 7Zip"]]<br/><br/><br/>
 
-## Instalation suivante
+## Installation suivante
 7-Zip servant à décompresser Boost la prochaine étape est la mise en place de ce dernier.<br/>
 **[Boost](fr_boost)**
  

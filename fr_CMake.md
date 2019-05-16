@@ -7,20 +7,20 @@ CMake est un outil logiciel multi-plateformes permettant de gérer le processus 
 Il sert à:
  * Télécharger les dépendances de medInria (ITK, VTK, etc)
  * Configurer la compilation
- * Génère les solutions et projets visual studio de medInria, des plugins, et des dépendances.
+ * Génère les solutions et projets Visual Studio de medInria, des plugins, et des dépendances.
 
 ## Pages relatives
  * [Téléchargement](https://github.com/Kitware/CMake/releases/download/v3.14.3/cmake-3.14.3-win64-x64.msi)
  * [Page officielle](https://cmake.org/)
 
-## Instalation
+## Installation
 ### Procédure
-Suivez l'instalation par défault de CMake
+Suivez l'installation par défaut de CMake
 
 ### Attention<br/>
-Il est déconseillé d'ajouter CMake au path système car il vient avec certaines dll de Qt qui pourrait entrer en conflict avec la version installer de Qt.
-Les disfonctionnements provoqués par ce genre de problème sont difficile à idéntifier clairement, le débbugage de cette situatuion peut-être complexe.
+Il est déconseillé d'ajouter CMake au path système car il vient avec certaines dll de Qt qui pourrait entrer en conflit avec la version installer de Qt.
+Les disfonctionnements provoqués par ce genre de problème sont difficile à identifier clairement, le débogage de cette situation peut-être complexe.
 
-## Instalation suivante
+## Installation suivante
 L'instalation suivante est celle de CMake.<br/>
 **[Visual Studio](fr_visualstudio)**

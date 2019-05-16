@@ -17,7 +17,7 @@ Dans le cadre de medInria **`Tortoise Git`** apport beaucoup de souplesse graphi
 Exécutez l'installeur.<br/><br/>
 Sélectionnez `TortoiseGitPlink`.<br/>
 [[/img/devenv/windows/tortoise/tortoise_1.PNG|alt="TortoiseGitPlink"]]<br/><br/>
-Choisicez la langue de Tortoise, l'anglais est recommandé pour garder la cohérence avec le vocabulaire usuel de GIT.<br/>
+Choisissez la langue de Tortoise, l'anglais est recommandé pour garder la cohérence avec le vocabulaire usuel de GIT.<br/>
 [[/img/devenv/windows/tortoise/tortoise_2.PNG|alt="Langue"]]<br/><br/>
 Indiquez, l'emplacement de l’exécutable de Git si cela n'est pas automatiquement remplis, par défaut le chemin devrait être `C:\Program Files\Git\bin`.<br/>
 [[/img/devenv/windows/tortoise/tortoise_3.PNG|alt="Chemin de Git bin"]]<br/><br/>
@@ -29,7 +29,7 @@ Il peut être une bonne idée de continuer à personnaliser l'installation avec 
 
 ### Post installation
 Ouvrez les `Propriétés système` de Windows.<br/>
-[[/img/devenv/windows/sshVar1.PNG]]<br/><br/>
+[[/img/devenv/windows/sshVar_1.PNG]]<br/><br/>
 Cliquez sur `Variables d'environnement...`.<br/>
 [[/img/devenv/windows/sshVar_2.PNG|alt="Propriétés système"]]<br/><br/>
 Cliquez sur le bouton `Nouvelle...` du bas pour créer une nouvelle variable système.<br/>
@@ -39,9 +39,8 @@ Nommez la variable `GIT_SSH` et donnez lui pour valeur le chemin complet vers `T
 
 ### Attention
  * De mauvaises options peuvent rendre le téléchargement de source intégrer aux CMakes et donc in fine à Visual Studio inopérant.<br/>
- * La création de la variable `GIT_SSH` est primodiale pour que Git puisse utiliser l'authentification par clé ssh en console ou intégrer à des chaines de compilation.
+ * La création de la variable `GIT_SSH` est primordiale pour que Git puisse utiliser l'authentification par clé ssh en console ou intégrer à des chaines de compilation.
 
-## Installation suivante
-L’installation suivante est celle de `Tortoise Git`.<br/>
-**[Tortoise](fr_tortoise)**
+## Etape suivante
+Cloner le dépôt git de medInria.
  

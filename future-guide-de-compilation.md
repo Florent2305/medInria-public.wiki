@@ -1,4 +1,4 @@
-# Instalation de l'environement de dévellopement
+# Installation de l'environement de développement
 
 
 ## Liste des logiciels prérequis :
