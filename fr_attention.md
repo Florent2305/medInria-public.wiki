@@ -34,7 +34,7 @@ Points importants:
 <br/><br/><br/>
 
 ## Environnement de compilation
-
+Cette partie décrit toute les astuces pour rendre la chaine de compilation fonctionnel et agréable.
 ### 7-Zip
 Référez-vous à l'étape de post-installation.<br/>
 [7-Zip Attention](fr_7zip#Post-installation)
