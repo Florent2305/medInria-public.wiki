@@ -20,20 +20,22 @@
 ***
 ## Liste des logiciels fortement recommandés :
 
-|       |   |   |   |
-|-------|---|---|---|
-| **Process Explorer**<br/>Utile pour surveiller le processus de compilation est les instances de medInria en debug. |[Téléchargement](https://download.sysinternals.com/files/ProcessExplorer.zip)                    | [Page officielle](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) |   |
-| **Notpad++**<br/>        Utile pour éditer simplement des sources ainsi que les fichiers CMake de medInria.        |[Téléchargement](https://notepad-plus-plus.org/repository/7.x/7.6.6/npp.7.6.6.Installer.x64.exe) | [Page officielle](https://notepad-plus-plus.org/fr/)                                        |   |
-| **LLVM**<br/>            Utile pour vérifier le code via un plugin VisualStudio.                                   |[Téléchargement](https://llvm.org/)                                                              | [Page officielle](http://releases.llvm.org/8.0.0/LLVM-8.0.0-win64.exe)                      |   |
-|       |   |   |   |
+|       |   |   |
+|-------|---|---|
+| **Process Explorer**<br/>Utile pour surveiller le processus de compilation et les instances de medInria en debug.  |[Téléchargement](https://download.sysinternals.com/files/ProcessExplorer.zip)                    | [Page officielle](https://docs.microsoft.com/en-us/sysinternals/downloads/process-explorer) |
+| **Notpad++**<br/>        Utile pour éditer simplement des sources ainsi que les fichiers CMake de medInria.        |[Téléchargement](https://notepad-plus-plus.org/repository/7.x/7.6.6/npp.7.6.6.Installer.x64.exe) | [Page officielle](https://notepad-plus-plus.org/fr/)                                        |
+| **LLVM**<br/>            Utile pour vérifier le code via un plugin VisualStudio.                                   |[Téléchargement](https://llvm.org/)                                                              | [Page officielle](http://releases.llvm.org/8.0.0/LLVM-8.0.0-win64.exe)                      |
+
 
 
 ***
 ## Liste des logiciels potentiellement utiles :
 
-|       |   |   |   |
-|-------|---|---|---|
-| **Shell Link Extension**<br/>Utile pour visualiser ou créer des liens symboliques ou physique (symlink ou hardlink).  Ceci permet une gestion légère des dépendances de medInria aux dll des parties tièrces (itk, vtk, Qt, …) et des plugins. |[Téléchargement](http://schinagl.priv.at/nt/hardlinkshellext/HardLinkShellExt_X64.exe)                           | [Page officielle](http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension_fr.html) |   |
-| **Dependency walker**<br/>   Utile pour explorer les dépendances ( dll ) d’un plugin et ainsi déposer  pouvoir déposer les bonnes dll dans le répertoire de medInria.                                                                          |[Téléchargement](http://www.dependencywalker.com/depends22_x64.zip)                                              | [Page officielle](http://www.dependencywalker.com/)                                        |   |
-| **Winmerge**<br/>            Utile pour effectuer des comparaisons et merges entre différentes version d’un fichier ou d’un répertoire.                                                                                                        |[Téléchargement](https://netcologne.dl.sourceforge.net/project/winmerge/stable/2.16.2/WinMerge-2.16.2-Setup.exe) | [Page officielle](http://winmerge.org/)                                        |   |
-|       |   |   |   |
+|       |   |   |
+|-------|---|---|
+| **Shell Link Extension**<br/>Utile pour visualiser ou créer des liens symboliques ou physique (symlink ou hardlink).  Ceci permet une gestion légère des dépendances de medInria aux dll des parties tièrces (itk, vtk, Qt, …) et des plugins. |[Téléchargement](http://schinagl.priv.at/nt/hardlinkshellext/HardLinkShellExt_X64.exe)                           | [Page officielle](http://schinagl.priv.at/nt/hardlinkshellext/linkshellextension_fr.html) |
+| **Dependency walker**<br/>   Utile pour explorer les dépendances ( dll ) d’un plugin et ainsi pouvoir déposer les bonnes dll dans le répertoire de medInria.                                                                                   |[Téléchargement](http://www.dependencywalker.com/depends22_x64.zip)                                              | [Page officielle](http://www.dependencywalker.com/)                                       |
+| **Winmerge**<br/>            Utile pour effectuer des comparaisons et merges entre différentes version d’un fichier ou d’un répertoire.                                                                                                        |[Téléchargement](https://netcologne.dl.sourceforge.net/project/winmerge/stable/2.16.2/WinMerge-2.16.2-Setup.exe) | [Page officielle](http://winmerge.org/)                                                   |
+
+
+
