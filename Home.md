@@ -8,6 +8,6 @@ You can find in this wiki information on how to set devellopement environement :
  * [MacOS English   ](en_osx_Development-environement-setup).
 <br/>
 
-Information on how to contact the developers can be found on the [medInria web page](http://med.inria.fr) .
+You can find in this wiki information on how to [compile medInria](https://github.com/medInria/medInria-public/wiki/Compiling-medInria).
 
-If you want to contribute, we have [a page](https://github.com/medInria/medInria-public/wiki/Bugs-for-beginners) with some easy to start with bugs.
+Information on how to contact the developers can be found on the [medInria web page](http://med.inria.fr).
