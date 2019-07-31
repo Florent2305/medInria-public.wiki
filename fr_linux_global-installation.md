@@ -64,6 +64,7 @@ sudo apt-get install valgrind
 ```
 
 ### Ninja
+Ninja remplace make et permet des compilations plus rapides, il est de plus naturellement multi-threads et multi-processus.
 Installer Ninja, dans un terminal exécutez la commande :<br/>
 ```
 sudo apt-get install ninja-build
@@ -95,3 +96,4 @@ sudo apt-get install libglew-dev libsdl2-dev libsdl2-image-dev libglm-dev libfre
 
 ## Étape suivante suivante
 Installation de Qt et Qt-Creator
+**[Qt/Qt-Creator](fr_linux_Qt)**

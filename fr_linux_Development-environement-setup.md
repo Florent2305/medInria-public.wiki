@@ -1,10 +1,10 @@
 # Installation de l'environement de développement
 
 # Étape préliminaire
-|       |   |   |   |
-|-------|---|---|---|
-| **Clés SSH**<br/>Les clés ssh pour l'accès à GitHub.                              | [Étapes d'instalation](fr_linux_ssh) | | |
-|       |   |   |   |
+|       |   |
+|-------|---|
+| **Clés SSH**<br/>Les clés ssh pour l'accès à GitHub.                              | [Étapes d'instalation](fr_linux_ssh) |
+|       |   |
 ## Liste des logiciels prérequis :
 
 |       |   |   |   |
