@@ -29,5 +29,5 @@ Avec Qt vient l'IDE QtCreator, si vous souhaitez l'utiliser il faudra quand mêm
 
 ## Installation suivante
 L'instalation suivante est celle de CMake.<br/>
-**[CMake](fr_CMake)**
+**[CMake](fr_win_CMake)**
  

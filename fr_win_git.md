@@ -32,5 +32,5 @@ De **mauvaises options** peuvent rendre le téléchargement de source intégrer 
 
 ## Installation suivante
 L’installation suivante est celle de `Tortoise Git`.<br/>
-**[Tortoise](fr_tortoise)**
+**[Tortoise](fr_win_tortoise)**
  

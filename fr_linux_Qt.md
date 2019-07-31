@@ -1,4 +1,4 @@
-# Boost
+# Qt5
 
 ## Description
 Qt est une boîte à outils de widgets libre et open source permettant de créer des interfaces utilisateur graphiques ainsi que des applications multi-plateformes s'exécutant sur diverses plates-formes logicielles et matérielles.

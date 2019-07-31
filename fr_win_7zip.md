@@ -23,7 +23,7 @@ Il peut par la suite être très utile pour la compression de fichier même dans
 ## Pages relatives
  * [Téléchargement](https://www.7-zip.org/a/7z1900-x64.exe)
  * [Page officielle](https://www.7-zip.fr/)
- * **[Boost](fr_boost)**
+ * **[Boost](fr_win_boost)**
 
 ## Instalation
 ### Procédure
@@ -36,5 +36,5 @@ Dans les options de `7-Zip File Manager` associez 7-Zip au moins avec l'extantio
 
 ## Installation suivante
 7-Zip servant à décompresser Boost la prochaine étape est la mise en place de ce dernier.<br/>
-**[Boost](fr_boost)**
+**[Boost](fr_win_boost)**
  

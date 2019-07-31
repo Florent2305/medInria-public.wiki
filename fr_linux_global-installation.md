@@ -15,6 +15,7 @@ Sous linux **la plus part** des installations peuvent s'effectuer d'une seule ta
  
 
 ## Installations
+
 ### Git
 Dans un terminal exécutez la commande :<br/>
 ```
@@ -62,8 +63,8 @@ Installer Valgrind, dans un terminal exécutez la commande :<br/>
 sudo apt-get install valgrind
 ```
 
-### Valgrind
-Installer Valgrind, dans un terminal exécutez la commande :<br/>
+### Ninja
+Installer Ninja, dans un terminal exécutez la commande :<br/>
 ```
 sudo apt-get install ninja-build
 ```

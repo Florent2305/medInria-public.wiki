@@ -31,5 +31,5 @@ Il est important de rester cohérent dans les nom des clés.
 
 ## Installation suivante
 L’installation suivante est celle de `Git for Windows`.<br/>
-**[Git](fr_git)**
+**[Git](fr_win_git)**
  

@@ -30,5 +30,5 @@ Il faudra alors renseigner manuellement la variable CMake `Boost_INCLUDE_DIR` et
 
 ## Installation suivante
 L’installation suivante est celle de Qt5.<br/>
-**[Qt](fr_Qt)**
+**[Qt](fr_win_Qt)**
  

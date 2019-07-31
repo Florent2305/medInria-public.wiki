@@ -23,4 +23,4 @@ Les disfonctionnements provoqués par ce genre de problème sont difficile à id
 
 ## Installation suivante
 L'instalation suivante est celle de CMake.<br/>
-**[Visual Studio](fr_visualstudio)**
+**[Visual Studio](fr_win_visualstudio)**
