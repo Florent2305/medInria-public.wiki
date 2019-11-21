@@ -27,8 +27,6 @@ yum install gcc gcc-g++ gcc-c++ git subversion cmake qt-devel libXt-devel boost-
 
 ## On Mac
 
-/!\ To update
-
 In a terminal: 
  * `xcode-select --install`
  * As on `https://brew.sh/`: `/usr/bin/ruby -e "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/master/install)"`
@@ -38,10 +36,8 @@ Then:
 ``` bash
 brew update
 brew install cmake
-brew install cartr/qt4/qt
-brew install python
+brew install qt5
 brew install boost --with-python
-brew install swig
 ```
 
 ## On Windows
