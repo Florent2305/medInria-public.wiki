@@ -69,4 +69,15 @@ Or graphically: use CMake software, choose your source and build paths, configur
 
 # Run
 
+## On Linux
+
+``` bash
+cd superbuild
+./medInria.sh [--debug]
+```
+
+## On Mac
+
+## On Windows
+
 # Add external projects
