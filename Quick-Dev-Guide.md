@@ -43,4 +43,30 @@ brew install swig
 
 # Compilation
 
+## On Linux & Mac
+
+``` bash
+git clone https://github.com/medInria/medInria-public.git
+cd medInria-public && mkdir build
+cd build
+ccmake .. 
+#CMAKE_BUILD_TYPE_externals_pro = RelWithDebInfo
+#CMAKE_BUILD_TYPE_medInria = RelWithDebInfo
+#medInria_BUILD_TYPE = RelWithDebInfo
+#If you want the external projects source and build in a directory in medInria-public, not at the root:
+#EP_CHECKBOX_ON_TOP_LEVEL = Off 
+make -j8 [package]
+```
+
+## On Windows
+
+/!\ To update
+```
+cmake .. -G "Visual Studio 16 2019" -A Win32 #or "Visual Studio 14 2015", "Visual Studio 15 2017" without the "-A Win32" parameter
+msbuild ALL_BUILD.vcxproj /nologo /verbosity:minimal /maxcpucount /p:Configuration=Release
+```
+Or graphically: use CMake software, choose your source and build paths, configure, choose your Visual Studio version, fill parameters if needed, generate. Then open ALL_BUILD.vcxproj through CMake or your file manager, choose ALL_BUILD, and generate.
+
 # Run
+
+# Add external projects
