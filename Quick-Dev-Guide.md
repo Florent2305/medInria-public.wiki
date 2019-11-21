@@ -1,3 +1,9 @@
+# Supported OS
+ * Ubuntu 16 / 18
+ * Fedora ?
+ * Mac ?
+ * Windows 10
+
 # Pre-requisites
 
 ## On Linux
@@ -7,7 +13,8 @@ CMake should be >= CMake 3.3. You can check with cmake --version.
 ### On Deb based distributions (Debian, Ubuntu, Mint...)
 
 ```bash
-sudo apt install git g++ cmake cmake-curses-gui cmake qt5-default libboost-all-dev 
+sudo apt install git g++ cmake cmake-curses-gui cmake qt5-default libboost-all-dev
+sudo apt install qtcreator
 ```
 
 ### On RPM based distributions (Fedora, Red-Hat, OpenSUSE...)
@@ -58,6 +65,12 @@ ccmake ..
 make -j8 [package]
 ```
 
+In QtCreator:
+ * Open the CMakeLists, and choose the compilation directory
+ * Projects -> medInria -> Exec environment -> add variables
+ * 
+
+
 ## On Windows
 
 /!\ To update
@@ -69,15 +82,20 @@ Or graphically: use CMake software, choose your source and build paths, configur
 
 # Run
 
-## On Linux
+## On Linux and Mac
 
 ``` bash
 cd superbuild
 ./medInria.sh [--debug]
 ```
-
-## On Mac
+ * Or with QtCreator.
+ * On Linux you can run the `medInria.sh` script in the package, in the `bin` directory. 
+ * On Mac, you can install the DMG package and run the application. 
 
 ## On Windows
 
+Through Visual Studio (version ?), or installing the application.
+
 # Add external projects
+
+/!\ Add a way to add external plugins into medInria
