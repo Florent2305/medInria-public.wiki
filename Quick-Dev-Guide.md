@@ -75,22 +75,58 @@ msbuild ALL_BUILD.vcxproj /nologo /verbosity:minimal /maxcpucount /p:Configurati
 ```
 Or graphically: use CMake software, choose your source and build paths, configure, choose your Visual Studio version, fill parameters if needed, generate. Then open ALL_BUILD.vcxproj through CMake or your file manager, choose ALL_BUILD, and generate.
 
+# Packaging
+
+## On Linux
+
+```bash
+make package
+```
+And wait a bit... a new binary file is created for your OS.
+
+The generated file is a .zip, extract the file where you want.
+In a terminal, run cd bin and `./medInria_launcher.sh`, or directly double-click on `medInria_launcher.sh`
+
+## On Mac
+
+```bash
+make package
+```
+
+And wait a bit... a new binary file is created for your OS.
+
+The generated file is a .DMG, double-click on the binary and do the installation.
+You can find the software in your list of application.
+
+## On Windows
+
+You first need to compile everything in Release mode.
+Open medInria-public in Visual Studio, right-click on the project called PACKAGE, "Project only", "Generate ...".
+This can also be done in a Visual Studio Command Prompt with: 
+
+```bash
+cmake --build . --config Release --target package
+```
+
+The generated file is a .exe, double-click on the binary and do the installation.
+You can find the software in your list of application.
+
+
 # Run
 
 ## On Linux and Mac
 
 ``` bash
-cd superbuild
-./medInria.sh [--debug]
+./superbuild/medInria.sh [--debug]
 ```
  * Or with QtCreator.
- * On Linux you can run the `medInria.sh` script in the package, in the `bin` directory. 
- * On Mac, you can install the DMG package and run the application. 
+ * Or, on Linux you can run the `medInria.sh` script in the package, in the `bin` directory. 
+ * Or, on Mac, you can install the DMG package and run the application. 
 
 ## On Windows
 
-Through Visual Studio (v?), or installing the application.
+Through Visual Studio 2017, or installing the application.
 
 # Add external projects
 
-/!\ Add a way to add external plugins into medInria
+/!\ Add a way to add external plugins into medInria?
