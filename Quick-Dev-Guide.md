@@ -1,7 +1,7 @@
-# Supported OS
+# Minimum supported OS
  * Ubuntu 16 / 18
- * Fedora ?
- * Mac ?
+ * Fedora (v?)
+ * Mac (v?)
  * Windows 10
 
 # Pre-requisites
@@ -67,9 +67,8 @@ make -j8 [package]
 
 In QtCreator:
  * Open the CMakeLists, and choose the compilation directory
- * Projects -> medInria -> Exec environment -> add variables
- * 
-
+ * Projects -> medInria -> Exec environment -> add env variables found in `build/superbuild/medInria.sh`: MEDINRIA_PLUGINS_DIR and MEDINRIA_PLUGINS_DIR_LEGACY
+ * Cmake and compilation
 
 ## On Windows
 
@@ -94,7 +93,7 @@ cd superbuild
 
 ## On Windows
 
-Through Visual Studio (version ?), or installing the application.
+Through Visual Studio (v?), or installing the application.
 
 # Add external projects
 
