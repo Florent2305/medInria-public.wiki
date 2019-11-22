@@ -33,12 +33,15 @@ sudo apt-get install g++
 <br/>
 For Clang and in particular Clang-Tidy is indispensable for the verification of coding rules. <br/>
 Install Clang in a terminal run the command: <br/> 
+
 ```
 sudo apt-get install clang clang-tidy
 ```
+
 <br/>
 To debug it, it is likely that it is already installed by default in your linux distribution. <br/>
 Install GDB in a terminal run the command: <br/> 
+
 ```
 sudo apt-get install gdb
 ```
