@@ -1,4 +1,4 @@
-# Git for Windows
+# Tortoise Git
 
 ## Description
 Tortoise Git apporte une gestion graphique pour Git et une excellente intégration à l'explorateur Windows.<br/>

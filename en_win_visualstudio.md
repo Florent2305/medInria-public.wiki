@@ -4,7 +4,7 @@
 Visual Studio is a multi-language IDE / Compiler package. Provided by Microsoft it is the one that integrates better with Windows.
 
  
-## Utilisation
+## Usage
 It is the compiler for medInria on Windows, and more specifically its C / C ++ component also call Visual C ++. <br/>
 _If you use a `newer version`, just make sure that the version is not too recent, mainly for` CMake` and `Qt`._ <br/> <br/> <br/>
 
