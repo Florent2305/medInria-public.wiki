@@ -31,6 +31,6 @@ Ajoutez les lignes suivante à votre fichier .bashrc
 source $HOME/.keychain/$HOSTNAME-sh
 ```
 ## Étape suivante suivante
-L’installation suivante est celle de `Git for Windows`.<br/>
-**[Git](fr_git)**
+L’installation suivante est installation global pour linux.<br/>
+**[global install](fr_linux_global installation)**
  
