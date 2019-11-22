@@ -14,9 +14,9 @@ Dans un terminal dans le répertoire de l'utilisateur courant exécutez la comma
 mkdir .ssh
 cd .ssh
 ```
-[[/img/devenv/linux/ssh_1.PNG|alt="création du dossier de clé ssh"]]<br/><br/>
+[[/fr/devenv/linux/ssh/ssh_1.PNG|alt="création du dossier de clé ssh"]]<br/><br/>
 Exécutez la commande `ssh-keygen -t rsa` pour générez une paire de clé publique/privé.<br/>
-[[/img/devenv/linux/ssh_2.PNG|alt="création de la clé ssh"]]<br/><br/>
+[[/fr/devenv/linux/ssh/ssh_2.PNG|alt="création de la clé ssh"]]<br/><br/>
 Entrez une passphrase et copiez/collez la clé publique dans votre compte github si vous en disposez d'un.<br/>
 Enregistrez la clé publique dans un fichier `id_rsa.pub` dand le dossier `.ssh`
 Les fichiers ainsi créés doivent être en lecture écriture uniquement pour votre utilisateur, si cela n'est pas le cas effectuiez un `chmod 600` desuus.
