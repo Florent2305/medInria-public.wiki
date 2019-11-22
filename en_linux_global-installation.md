@@ -96,4 +96,4 @@ sudo apt-get install libglew-dev libsdl2-dev libsdl2-image-dev libglm-dev libfre
 
 ## Next step
 Installation of Qt and Qt-Creator
-**[Qt/Qt-Creator](fr_linux_Qt)**
+**[Qt/Qt-Creator](en_linux_Qt)**
