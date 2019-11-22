@@ -7,11 +7,11 @@ Qt is a free and open source widgets toolkit for creating graphical user interfa
 It serves as a base for the medInria GUI and also provides an abstraction of the operating system for example for plugin loading.
 
 ## Related pages
- * [Download] (https://www.qt.io/download-thank-you)
- * [Official page] (https://www.qt.io/)
+ *  [Download](https://www.qt.io/download-thank-you)
+ *  [Official page](https://www.qt.io/)
 
-## Instalation
-Two options are available to you. The instalation with the official installer which makes it possible to benefit from the last versions of Qt, it is the **solution strongly recommend** or the installation by the pakages of pakages apt in command line.
+## Installation
+Two options are available to you. The installation with the official installer which makes it possible to benefit from the last versions of Qt, it is the **solution strongly recommend** or the installation by the repositories of packages apt in command line.
 ### Graphic Procedure
 After downloading the installer file give it the rights of execution then start the installation of Qt either directly for a local installation to your user or with sudo for a system installation. <br/>
 
