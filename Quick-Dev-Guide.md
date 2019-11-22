@@ -1,12 +1,13 @@
-# Minimum supported OS
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Minimum supported OS
+
  * Ubuntu 16 / 18
  * Fedora (v?)
  * Mac (v?)
  * Windows 10
 
-# Pre-requisites
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Pre-requisites
 
-## On Linux
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux
 
 CMake should be >= CMake 3.3. You can check with cmake --version.
 
@@ -25,7 +26,7 @@ sudo apt install qtcreator
 yum install gcc gcc-g++ gcc-c++ git subversion cmake qt-devel libXt-devel boost-devel qtwebkit-devel
 ```
 
-## On Mac
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Mac
 
 In a terminal: 
  * `xcode-select --install`
@@ -40,13 +41,13 @@ brew install qt5
 brew install boost --with-python
 ```
 
-## On Windows
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
 
 [See en_win_Development-environement-setup](https://github.com/Florent2305/medInria-public/wiki/en_win_Development-environement-setup)
 
-# Compilation
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Compilation
 
-## On Linux & Mac
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux & Mac
 
 ``` bash
 git clone https://github.com/medInria/medInria-public.git
@@ -66,7 +67,7 @@ In QtCreator:
  * Projects -> medInria -> Exec environment -> add env variables found in `build/superbuild/medInria.sh`: MEDINRIA_PLUGINS_DIR and MEDINRIA_PLUGINS_DIR_LEGACY
  * Cmake and compilation
 
-## On Windows
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
 
 /!\ To update
 ```
@@ -75,9 +76,9 @@ msbuild ALL_BUILD.vcxproj /nologo /verbosity:minimal /maxcpucount /p:Configurati
 ```
 Or graphically: use CMake software, choose your source and build paths, configure, choose your Visual Studio version, fill parameters if needed, generate. Then open ALL_BUILD.vcxproj through CMake or your file manager, choose ALL_BUILD, and generate.
 
-# Packaging
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Packaging
 
-## On Linux
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux
 
 ```bash
 make package
@@ -87,7 +88,7 @@ And wait a bit... a new binary file is created for your OS.
 The generated file is a .zip, extract the file where you want.
 In a terminal, run cd bin and `./medInria_launcher.sh`, or directly double-click on `medInria_launcher.sh`
 
-## On Mac
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Mac
 
 ```bash
 make package
@@ -98,7 +99,7 @@ And wait a bit... a new binary file is created for your OS.
 The generated file is a .DMG, double-click on the binary and do the installation.
 You can find the software in your list of application.
 
-## On Windows
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
 
 You first need to compile everything in Release mode.
 Open medInria-public in Visual Studio, right-click on the project called PACKAGE, "Project only", "Generate ...".
@@ -112,9 +113,9 @@ The generated file is a .exe, double-click on the binary and do the installation
 You can find the software in your list of application.
 
 
-# Run
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Run
 
-## On Linux and Mac
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Linux and Mac
 
 ``` bash
 ./superbuild/medInria.sh [--debug]
@@ -123,10 +124,10 @@ You can find the software in your list of application.
  * Or, on Linux you can run the `medInria.sh` script in the package, in the `bin` directory. 
  * Or, on Mac, you can install the DMG package and run the application. 
 
-## On Windows
+## ![#1589F0](https://placehold.it/15/1589F0/000000?text=+) On Windows
 
 Through Visual Studio 2017, or installing the application.
 
-# Add external projects
+# ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Add external projects
 
 /!\ Add a way to add external plugins into medInria?
