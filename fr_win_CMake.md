@@ -1,4 +1,4 @@
-# Boost
+# CMake
 
 ## Description
 CMake est un outil logiciel multi-plateformes permettant de gérer le processus de construction d'un logiciel à l'aide d'une méthode indépendante du compilateur.
