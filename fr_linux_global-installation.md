@@ -4,13 +4,13 @@
 Sous linux **la plus part** des installations peuvent s'effectuer d'une seule tache en ligne de commande.
  
 ## Liste des logiciels
-### Logiciels obligatoirs
+### Logiciels obligatoires
  * **Git**
  * **Compilateurs et debugger C++**
  * **CMake**
  * **Boost**
  * **Valgrind**
-### Logiciel recomandé
+### Logiciel recommandé
  * **Ninja** 
  
 
@@ -48,7 +48,7 @@ Installer CMake, dans un terminal exécutez la commande :<br/>
 ```
 sudo apt-get install cmake cmake-curses-gui cmake-qt-gui
 ```
-**cmake-curses-gui** et **cmake-qt-gui** sont les deuxc interfaces, ligne de commandes et GUI pour contrôler CMake.
+**cmake-curses-gui** et **cmake-qt-gui** sont les deux interfaces, ligne de commandes et GUI pour contrôler CMake.
 
 
 ### Boost
@@ -94,6 +94,6 @@ sudo apt-get install ninja-build
 sudo apt-get install libglew-dev libsdl2-dev libsdl2-image-dev libglm-dev libfreetype6-dev
 ```
 
-## Étape suivante suivante
+## Étape suivante
 Installation de Qt et Qt-Creator
 **[Qt/Qt-Creator](fr_linux_Qt)**
