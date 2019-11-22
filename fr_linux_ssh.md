@@ -32,5 +32,7 @@ source $HOME/.keychain/$HOSTNAME-sh
 ```
 ## Étape suivante suivante
 L’installation suivante est installation global pour linux.<br/>
-**[global install](fr_linux_global installation)**
+**[global install](fr_linux_global-installation)**
+
+
  
