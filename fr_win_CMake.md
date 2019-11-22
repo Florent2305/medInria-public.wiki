@@ -22,5 +22,5 @@ Il est déconseillé d'ajouter CMake au path système car il vient avec certaine
 Les disfonctionnements provoqués par ce genre de problème sont difficile à identifier clairement, le débogage de cette situation peut-être complexe.
 
 ## Installation suivante
-L'instalation suivante est celle de CMake.<br/>
+L'instalation suivante est celle de Visual Studio.<br/>
 **[Visual Studio](fr_win_visualstudio)**

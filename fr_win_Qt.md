@@ -10,7 +10,7 @@ Il sert de base à l'interface graphique de medInria  et assure en plus une abst
  * [Téléchargement](https://www.qt.io/download-thank-you)
  * [Page officielle](https://www.qt.io/)
 
-## Instalation
+## Installation
 ### Procédure
 Lancez l'installation de Qt.<br/>
 
@@ -28,6 +28,6 @@ L'installation prend un certain temps.<br/>
 Avec Qt vient l'IDE QtCreator, si vous souhaitez l'utiliser il faudra quand même installer Visual Studio pour avoir le compilateur.
 
 ## Installation suivante
-L'instalation suivante est celle de CMake.<br/>
+L'installation suivante est celle de CMake.<br/>
 **[CMake](fr_win_CMake)**
  
