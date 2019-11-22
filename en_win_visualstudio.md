@@ -18,7 +18,7 @@ Run the Visual Studio 2017 installer. <br/> <br/>
 Select ** Desktop Development in C ++ ** <br/>
 [[/img/devenv/windows/visualstudio/VS2017_1.PNG|alt="Dev C ++ Desktop "]] <br/> <br/>
 Make sure ** Visual C ++ Tools for CMake ** is checked <br/>
-[[/Img/devenv/windows/visualstudio/VS2017_2.PNG]] <br/>
+[[/img/devenv/windows/visualstudio/VS2017_2.PNG]] <br/>
 For an optimum development environment prefer the ** Visual C ++ ** interface <br/>
-[[/Img/devenv/windows/visualstudio/VS2017_3.PNG]] <br/>
+[[/img/devenv/windows/visualstudio/VS2017_3.PNG]] <br/>
 
