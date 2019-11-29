@@ -11,7 +11,7 @@ Il sert de base à l'interface graphique de medInria  et assure en plus une abst
  * [Page officielle](https://www.qt.io/)
 
 ## Instalation
-Deux options s'offre à vous. L'instalation avec l'installeur officiel qui permet de bénéficier des dernière versions de Qt, c'est la **solution fortement recommander** ou l'instalationvia les dépots de pakages apt en ligne de commande.
+Deux options s'offre à vous. L'instalation avec l'installeur officiel qui permet de bénéficier des dernière versions de Qt, c'est la **solution fortement recommander** ou l'instalation via les dépots de packages apt en ligne de commande.
 ### Procédure Graphique
 Apres avoir télécharger le fichier de l'installeur donnez lui les droits d'execution puis lancez l'installation de Qt soit directement pour une installation local à votre user ou avec sudo pour une installation système.<br/>
 
