@@ -2,7 +2,7 @@
 
  * Ubuntu 16 / 18
  * Fedora (v?)
- * Mac (v?)
+ * Mac 10.13
  * Windows 10
 
 # ![#f03c15](https://placehold.it/15/f03c15/000000?text=+) Pre-requisites
