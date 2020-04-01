@@ -8,7 +8,7 @@ As part of medInria ** `PuTTY` ** brings the generation of SSH keys. <br/>
 ** IMPORTANT ** SSH keys are essential for 'private parties' of medInria and greatly facilitate transactions with github.
 
 ## Pages relatives
- * [Download](https://the.earth.li/~sgtatham/putty/latest/w64/putty-64bit-0.71-installer.msi)
+ * [Download](https://the.earth.li/~sgtatham/putty/0.73/w64/putty-64bit-0.73-installer.msi)
  * [Official website](https://www.putty.org/)
 
 ## Installation
