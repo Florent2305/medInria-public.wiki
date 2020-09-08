@@ -25,7 +25,8 @@ Générez une paire de clé publique/privé en cliquant sur `Generate`, puis agi
 [[/img/devenv/windows/putty/puttygen_2.PNG|alt="Génération des clés SSH"]]<br/><br/>
 Entrez une passphrase et copiez/collez la clé publique OpenSSH dans votre compte github si vous en disposez d'un.<br/>
 [[/img/devenv/windows/putty/puttygen_3.PNG|alt="Passphrase de protection des clés SSH"]]<br/><br/>
-Sauvegardez les clés privées dans le dossier .ssh<br/><br/>
+
+Sauvegardez les clés privées dans le dossier `.ssh`, avec l'extension `.ppk`.<br/><br/>
 [[/img/devenv/windows/putty/puttygen_4.PNG|alt="Exécution du générateur de clé SSH"]]<br/><br/>
 
 ### Attention<br/>
