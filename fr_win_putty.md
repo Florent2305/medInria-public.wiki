@@ -5,7 +5,7 @@ PuTTY est un client SSH.
  
 ## Utilisation
 Dans le cadre de medInria **`PuTTY`** apporte la génération des clés SSH.<br/>
-**IMPORTANT** Les clés SSH sont indispensables pour les `parties privées` de medInria et facilites grandement les `transactions avec github`.
+**IMPORTANT** Les clés SSH sont indispensables pour les `parties privées` de medInria et facilitent grandement les `transactions avec Github`.
 
 ## Pages relatives
  * [Téléchargement](https://the.earth.li/~sgtatham/putty/0.73/w64/putty-64bit-0.73-installer.msi)
@@ -13,7 +13,7 @@ Dans le cadre de medInria **`PuTTY`** apporte la génération des clés SSH.<br/
 
 ## Installation
 ### Procédure
-Suivez l'instalation par défaut de PuTTY.
+Suivez l'installation par défaut de PuTTY.
 ### Post installation
 Dans une console dans le répertoire de l'utilisateur courant exécutez la commande `mkdir .ssh`<br/>
 [[/img/devenv/windows/sshKey.PNG|alt="création du dossier de clé ssh"]]<br/><br/>
@@ -27,7 +27,7 @@ Sauvegardez les clés dans le dossier .ssh<br/><br/>
 [[/img/devenv/windows/putty/puttygen_4.PNG|alt="Exécution du générateur de clé SSH"]]<br/><br/>
 
 ### Attention<br/>
-Il est important de rester cohérent dans les nom des clés.
+Il est important de rester cohérent dans les noms des clés.
 
 ## Installation suivante
 L’installation suivante est celle de `Git for Windows`.<br/>
