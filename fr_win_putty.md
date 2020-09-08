@@ -12,8 +12,10 @@ Dans le cadre de medInria **`PuTTY`** apporte la génération des clés SSH.<br/
  * [Page officielle](https://www.putty.org/)
 
 ## Installation
+
 ### Procédure
 Suivez l'installation par défaut de PuTTY.
+
 ### Post installation
 Dans une console dans le répertoire de l'utilisateur courant exécutez la commande `mkdir .ssh`<br/>
 [[/img/devenv/windows/sshKey.PNG|alt="création du dossier de clé ssh"]]<br/><br/>
@@ -23,7 +25,7 @@ Générez une paire de clé publique/privé en cliquant sur `Generate`, puis agi
 [[/img/devenv/windows/putty/puttygen_2.PNG|alt="Génération des clés SSH"]]<br/><br/>
 Entrez une passphrase et copiez/collez la clé publique OpenSSH dans votre compte github si vous en disposez d'un.<br/>
 [[/img/devenv/windows/putty/puttygen_3.PNG|alt="Passphrase de protection des clés SSH"]]<br/><br/>
-Sauvegardez les clés dans le dossier .ssh<br/><br/>
+Sauvegardez les clés privées dans le dossier .ssh<br/><br/>
 [[/img/devenv/windows/putty/puttygen_4.PNG|alt="Exécution du générateur de clé SSH"]]<br/><br/>
 
 ### Attention<br/>
