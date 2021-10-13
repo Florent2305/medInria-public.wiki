@@ -8,7 +8,7 @@ Dans le cadre de medInria **`Boost`** apporte le support des _polynômes de Lege
 Sa mise en oeuvre est présente dans le plugin **`itkDataSHImage`**.
 
 ## Related pages
- * [Download](https://dl.bintray.com/boostorg/release/1.70.0/source/boost_1_70_0.7z)
+ * [Download](https://boostorg.jfrog.io/ui/native/main/release/1.76.0/source/boost_1_76_0.7z)
  * [Official website](https://www.boost.org/)
 
 ## Installation
